@@ -2,7 +2,7 @@
 
 A backend recommendation service built the way a cloud-native team would: an API, an event-driven worker on Google Pub/Sub, Redis for features, tests against the real stack, and logs a Splunk search can read.
 
-Site: https://gerardrecinto.github.io/personalization-lab/
+Site: https://gerardrecinto.github.io/personalization/
 
 ## How it works
 
